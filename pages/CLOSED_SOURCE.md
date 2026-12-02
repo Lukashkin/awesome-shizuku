@@ -14,6 +14,7 @@ This sublist only contains applications that are closed-source.
 ## Table of contents
 
 - [Closed-source apps](#closed-source-apps)
+  - [AI agents](#ai-agents)
   - [Audio](#audio)
   - [Automation](#automation)
   - [Customization](#customization)
@@ -34,6 +35,10 @@ This sublist only contains applications that are closed-source.
 --------------------
 
 ## Closed-source apps
+
+### AI agents
+
+* [Oktobot](https://github.com/seko121/oktobot-releases) - AI agent that controls your phone through chat and voice. Optional Shizuku support keeps its accessibility service running after crashes or reboots. `Proprietary`
 
 ### Audio
 
